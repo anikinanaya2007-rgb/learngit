@@ -1,4 +1,4 @@
-public class Transport {
+public abstract class Transport {
 
     protected float speed, weight;
     protected String color;
@@ -13,6 +13,9 @@ public class Transport {
         this.weight = weight;
         this.coordinates = coordinates;
     }
+
+    public abstract void moveObject(float speed);
+    public abstract boolean stopObject();
 
     protected void setValues(float speed, float weight, String color, byte[] coordinates){
         this.speed = speed;

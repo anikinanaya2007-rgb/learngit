@@ -4,9 +4,23 @@ public class Truck extends Transport{
     public Truck(float weight, byte[] coordinates){
        super(weight , coordinates);
     }
+
+
     public Truck(float weight, byte[] coordinates, boolean isLoaded){
         super(weight , coordinates);
         this.isLoaded = isLoaded;
+    }
+
+    @Override
+    public boolean stopObject() {
+        this.speed = 0;
+        return true;
+    }
+
+    @Override
+    public void moveObject(float speed) {
+        System.out.println("Our object moves with speed: "+ speed);
+
     }
 
     @Override
